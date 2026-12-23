@@ -1,0 +1,219 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="night"], [data-theme="night"] *));
+
+:root {
+  --bg-from: #FFF7FA;
+  --bg-mid: #FDF8FD;
+  --bg-to: #F2F8FF;
+
+  --surface-card: rgba(255, 255, 255, 0.76);
+  --surface-card-strong: rgba(255, 255, 255, 0.88);
+  --surface-subtle: rgba(255, 244, 249, 0.72);
+  --surface-sky: rgba(240, 247, 255, 0.78);
+  --surface-lavender: rgba(245, 242, 255, 0.78);
+  --surface-mint: rgba(235, 250, 244, 0.82);
+
+  --border-pastel: #F3D6E4;
+  --border-soft: rgba(243, 214, 228, 0.75);
+  --border-sky: rgba(125, 185, 240, 0.35);
+
+  --text-primary: #3A3244;
+  --text-secondary: #776C82;
+  --text-muted: #968BA1;
+
+  --accent-sakura: #EB86A8;
+  --accent-sakura-deep: #D96C92;
+  --accent-sky: #7DB9F0;
+  --accent-lavender: #B5A8E6;
+  --accent-mint: #6CC4A1;
+
+  --shadow-pastel: 0 8px 30px rgba(235, 134, 168, 0.12);
+  --shadow-hover: 0 14px 36px rgba(235, 134, 168, 0.18);
+  --hero-fade-to: #FFF7FA;
+  --hero-img-opacity: 0.35;
+}
+
+[data-theme="night"] {
+  --bg-from: #1F1B2E;
+  --bg-mid: #241F36;
+  --bg-to: #1E2538;
+
+  --surface-card: rgba(39, 34, 58, 0.78);
+  --surface-card-strong: rgba(45, 39, 66, 0.9);
+  --surface-subtle: rgba(54, 46, 78, 0.72);
+  --surface-sky: rgba(36, 48, 72, 0.72);
+  --surface-lavender: rgba(49, 43, 76, 0.75);
+  --surface-mint: rgba(34, 58, 56, 0.72);
+
+  --border-pastel: rgba(235, 168, 198, 0.22);
+  --border-soft: rgba(212, 184, 226, 0.18);
+  --border-sky: rgba(125, 185, 240, 0.25);
+
+  --text-primary: #F3ECF8;
+  --text-secondary: #BFB5CC;
+  --text-muted: #988DAA;
+
+  --accent-sakura: #F09BB8;
+  --accent-sakura-deep: #F4AEC6;
+  --accent-sky: #8EC4F5;
+  --accent-lavender: #C3B7EE;
+  --accent-mint: #7CD0AE;
+
+  --shadow-pastel: 0 10px 34px rgba(10, 8, 22, 0.35);
+  --shadow-hover: 0 16px 40px rgba(10, 8, 22, 0.45);
+  --hero-fade-to: #1F1B2E;
+  --hero-img-opacity: 0.22;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Be Vietnam Pro', 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+  color: var(--text-primary);
+  background: linear-gradient(135deg, var(--bg-from) 0%, var(--bg-mid) 48%, var(--bg-to) 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background 0.4s ease, color 0.3s ease;
+}
+
+.font-kr {
+  font-family: 'Noto Sans KR', 'Be Vietnam Pro', sans-serif;
+  letter-spacing: 0.01em;
+}
+
+.font-vn {
+  font-family: 'Be Vietnam Pro', 'Noto Sans KR', sans-serif;
+}
+
+.glass-card {
+  background: var(--surface-card);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-pastel);
+  box-shadow: var(--shadow-pastel);
+}
+
+.glass-card-strong {
+  background: var(--surface-card-strong);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-pastel);
+  box-shadow: var(--shadow-pastel);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* Custom pastel scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(235, 134, 168, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(235, 134, 168, 0.48);
+}
+
+/* 3D Flashcard helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Chill audio sound wave animation */
+@keyframes wavePulse {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-wave-1 {
+  animation: wavePulse 1.1s ease-in-out infinite;
+}
+.animate-wave-2 {
+  animation: wavePulse 0.85s ease-in-out 0.18s infinite;
+}
+.animate-wave-3 {
+  animation: wavePulse 1.25s ease-in-out 0.34s infinite;
+}
+.animate-wave-4 {
+  animation: wavePulse 0.95s ease-in-out 0.5s infinite;
+}
+
+/* Gentle pastel range slider */
+input[type='range'].pastel-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: rgba(235, 134, 168, 0.22);
+  outline: none;
+}
+
+input[type='range'].pastel-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  border-radius: 9999px;
+  background: var(--accent-sakura);
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(235, 134, 168, 0.4);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type='range'].pastel-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type='range'].pastel-slider-sky {
+  background: rgba(125, 185, 240, 0.25);
+}
+
+input[type='range'].pastel-slider-sky::-webkit-slider-thumb {
+  background: var(--accent-sky);
+  box-shadow: 0 2px 8px rgba(125, 185, 240, 0.4);
+}

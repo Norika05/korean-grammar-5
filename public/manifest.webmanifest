@@ -1,0 +1,19 @@
+{
+  "name": "Get It Korean Grammar 5 — Ngữ Pháp Tiếng Hàn Cao Cấp",
+  "short_name": "Korean 5",
+  "description": "Ứng dụng học ngữ pháp tiếng Hàn cao cấp Get It Korean Grammar 5 (8 chương, 36 chủ điểm, 109 ví dụ, 51 bài tập, Flashcard 3D, phát âm & Lo-fi Chill).",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7FA",
+  "theme_color": "#EB86A8",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

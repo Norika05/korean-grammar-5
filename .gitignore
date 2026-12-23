@@ -1,0 +1,11 @@
+node_modules
+dist
+.netlify
+*.pdf
+*.docx
+docs
+scripts
+.DS_Store
+*.local
+__pycache__
+*.pyc

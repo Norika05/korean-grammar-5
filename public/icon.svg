@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EB86A8" />
+      <stop offset="55%" stop-color="#C89AE6" />
+      <stop offset="100%" stop-color="#7DB9F0" />
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="124" fill="url(#bg)" />
+  <rect x="28" y="28" width="456" height="228" rx="98" fill="url(#shine)" />
+  <text
+    x="256"
+    y="286"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#FFFFFF"
+    font-family="'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+    font-size="250"
+    font-weight="700"
+  >한</text>
+  <circle cx="396" cy="116" r="24" fill="#FFF7FA" fill-opacity="0.88" />
+  <text
+    x="396"
+    y="119"
+    text-anchor="middle"
+    dominant-baseline="middle"
+    fill="#D96C92"
+    font-family="sans-serif"
+    font-size="28"
+    font-weight="700"
+  >5</text>
+</svg>
